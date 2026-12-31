@@ -1,0 +1,41 @@
+### Hola, soy Alvaro Vera (`Alvav2`) 👋
+
+Estudiante de últimos ciclos de **Ingeniería de Sistemas** con formación técnica previa en **Administración de Negocios Bancarios y Financieros**.
+
+Me enfoco en diseñar y construir software confiable de principio a fin, combinando **Desarrollo de Software**, **Inteligencia Artificial Aplicada** (NLP, RAG y Visión por Computadora) y **Seguridad Informática Aplicada**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alvaro%20Vera%20Velasquez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alvaro-vera-velasquez/)
+[![Hugging Face Demo](https://img.shields.io/badge/Hugging%20Face-BANDINO%20Demo-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/zeuqsalev/bandino)
+
+---
+
+### Áreas de enfoque
+
+- **Inteligencia Artificial Aplicada (NLP, RAG & Computer Vision):** Asistentes conversacionales con recuperación híbrida (FAISS + BM25), embeddings semánticos sin truncamiento (SBERT) y modelos de visión desplegados en dispositivos móviles offline (TensorFlow Lite).
+- **Seguridad Informática Aplicada:** Seguridad por diseño en sistemas con IA y APIs (guardrails anti-prompt-injection, redacción en tiempo real de PII, control de acceso RBAC/ACL, JWT/PBKDF2 y validación formal de consultas).
+- **Desarrollo de Software y Sistemas:** Aplicaciones web y móviles (Python, TypeScript, Kotlin/Android), compiladores e intérpretes propios (Python y C++), bases de datos SQL, contenedores Docker y pruebas automatizadas.
+
+---
+
+### Stack técnico
+
+- **Lenguajes:** `Python` · `C++` · `Kotlin` · `TypeScript` · `SQL (SQLite / SQL Server / MySQL)`
+- **IA y Ciencia de Datos:** `PyTorch` · `TensorFlow / TFLite` · `Scikit-learn` · `Sentence-Transformers` · `FAISS` · `Pandas` · `NumPy`
+- **Frameworks y Herramientas:** `FastAPI` · `Flask` · `Android (CameraX)` · `Docker` · `OpenGL / SFML` · `OpenCV` · `Git`
+
+---
+
+### Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías | Enlaces |
+| :--- | :--- | :--- | :--- |
+| **[BANDINO (`banca_chatbot`)](https://github.com/Alvav2/banca_chatbot)** | Asistente conversacional bancario híbrido que separa consultas normativas mediante RAG híbrido (FAISS + BM25) de operaciones deterministas con JWT/PBKDF2, RBAC/ACL, guardrails anti-prompt-injection, redacción PII y caché semántica. | `Python` `FastAPI` `FAISS` `BM25` `SQLite` `Docker` | [Repo](https://github.com/Alvav2/banca_chatbot) · [Demo en vivo](https://huggingface.co/spaces/zeuqsalev/bandino) |
+| **[SimilitudNLP (`similitud_nlp`)](https://github.com/Alvav2/similitud_nlp)** | Aplicación web local para comparar documentos (`.txt`, `.pdf`, `.docx`) mediante 6 métricas NLP léxicas y embeddings SBERT por ventanas deslizantes con solapamiento, matriz interactiva y exportación CSV. | `Python` `Flask` `SBERT` `Scikit-learn` `PyMuPDF` | [Repo](https://github.com/Alvav2/similitud_nlp) |
+
+> Próximas publicaciones en preparación: **NaturalSQL / FormalQL** (compilador de 4 fases + Text-to-SQL verificado) y **Señales Perú** (MobileNetV2 + TensorFlow Lite + app Android Kotlin offline para 169 clases).
+
+---
+
+### Contacto
+
+- **LinkedIn:** [linkedin.com/in/alvaro-vera-velasquez](https://www.linkedin.com/in/alvaro-vera-velasquez/)
