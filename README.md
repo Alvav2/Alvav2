@@ -11,9 +11,9 @@ Me enfoco en diseñar y construir software confiable de principio a fin, combina
 
 ### Áreas de enfoque
 
+- **Desarrollo de Software y Sistemas:** Aplicaciones web y móviles (Python, TypeScript, Kotlin/Android), compiladores e intérpretes propios (Python y C++), bases de datos SQL, contenedores Docker y pruebas automatizadas.
 - **Inteligencia Artificial Aplicada (NLP, RAG & Computer Vision):** Asistentes conversacionales con recuperación híbrida (FAISS + BM25), embeddings semánticos sin truncamiento (SBERT) y modelos de visión desplegados en dispositivos móviles offline (TensorFlow Lite).
 - **Seguridad Informática Aplicada:** Seguridad por diseño en sistemas con IA y APIs (guardrails anti-prompt-injection, redacción en tiempo real de PII, control de acceso RBAC/ACL, JWT/PBKDF2 y validación formal de consultas).
-- **Desarrollo de Software y Sistemas:** Aplicaciones web y móviles (Python, TypeScript, Kotlin/Android), compiladores e intérpretes propios (Python y C++), bases de datos SQL, contenedores Docker y pruebas automatizadas.
 
 ---
 
